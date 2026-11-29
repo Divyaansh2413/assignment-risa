@@ -1,0 +1,115 @@
+{
+  "event": "CampusFest 2025 (historical reference; fictional dataset)",
+  "source_period": "15 Jan\u201320 Apr 2025; event 12\u201313 Apr 2025",
+  "source_note": "Historical campaign-level figures are derived from the supplied Attendee Dataset. Prospective targets, budgets and experiments in the strategy are planning assumptions.",
+  "targets": {
+    "base_attendees": 3200,
+    "stretch_attendees": 4000,
+    "capacity": 4200,
+    "budget_inr": 450000
+  },
+  "campaigns": [
+    {
+      "name": "Campus Ambassadors",
+      "reach": 90171,
+      "identified": 600,
+      "registrations": 520,
+      "attended": 390,
+      "spend": 42000,
+      "owner": "Meera Iyer",
+      "channel": "Ambassadors"
+    },
+    {
+      "name": "Paid Social",
+      "reach": 200922,
+      "identified": 960,
+      "registrations": 680,
+      "attended": 340,
+      "spend": 93000,
+      "owner": "Arjun Verma",
+      "channel": "Paid social"
+    },
+    {
+      "name": "Creator Partners",
+      "reach": 142321,
+      "identified": 490,
+      "registrations": 350,
+      "attended": 175,
+      "spend": 59000,
+      "owner": "Nisha Rao",
+      "channel": "Creators"
+    },
+    {
+      "name": "College Partnerships",
+      "reach": 98433,
+      "identified": 500,
+      "registrations": 450,
+      "attended": 385,
+      "spend": 31000,
+      "owner": "Meera Iyer",
+      "channel": "College partnerships"
+    },
+    {
+      "name": "Student Referrals",
+      "reach": 48915,
+      "identified": 410,
+      "registrations": 350,
+      "attended": 275,
+      "spend": 19000,
+      "owner": "Dev Malhotra",
+      "channel": "Referrals"
+    },
+    {
+      "name": "Organic Search",
+      "reach": 45091,
+      "identified": 290,
+      "registrations": 250,
+      "attended": 195,
+      "spend": 14000,
+      "owner": "Arjun Verma",
+      "channel": "Organic"
+    },
+    {
+      "name": "Community Groups",
+      "reach": 42858,
+      "identified": 250,
+      "registrations": 200,
+      "attended": 165,
+      "spend": 16000,
+      "owner": "Nisha Rao",
+      "channel": "Community"
+    }
+  ],
+  "tasks": [
+    {
+      "title": "Recruit 40 campus ambassadors across 20 priority colleges",
+      "owner": "Meera Iyer",
+      "due": "T-8 weeks",
+      "status": "Planned"
+    },
+    {
+      "title": "Launch referral codes and group nudges",
+      "owner": "Dev Malhotra",
+      "due": "T-7 weeks",
+      "status": "Planned"
+    },
+    {
+      "title": "Run paid-social creative/landing-page A/B test",
+      "owner": "Arjun Verma",
+      "due": "T-6 weeks",
+      "status": "Planned"
+    },
+    {
+      "title": "Secure college club bulk-registration drives",
+      "owner": "Meera Iyer",
+      "due": "T-6 weeks",
+      "status": "Planned"
+    },
+    {
+      "title": "Set up verified QR check-in and attendance reminders",
+      "owner": "Nisha Rao",
+      "due": "T-3 weeks",
+      "status": "Planned"
+    }
+  ]
+}
